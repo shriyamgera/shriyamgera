@@ -23,6 +23,6 @@
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=shriyamgera&show_icons=true&locale=en&theme=tokyonight" alt="shriyamgera" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=shriyamgera&&theme=tokyonight" alt="shriyamgera" /></p>
-<img src="https://d3frb2mbny706b.cloudfront.net/<your-username-here>" width="600">
+<img src="https://d3frb2mbny706b.cloudfront.net/shriyamgera" width="600">
 
 [![An image of @shriyamgera's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/shriyamgera)](https://holopin.io/@shriyamgera)
