@@ -7,7 +7,7 @@
 
 - 💬 Ask me about **React, React Native, Next, Mongo, Express, Node**
 
-- 📫 How to reach me **shriyamgera@gmail.com**
+- 📫 How to reach me **shriyamgeraworks@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
