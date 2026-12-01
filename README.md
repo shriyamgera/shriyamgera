@@ -5,7 +5,11 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=shriyamgera&label=Profile%20views&color=0e75b6&style=flat" alt="shriyamgera" /> </p>
 
-- 💬 Ask me about **React, React Native, Next, Mongo, Express, Node**
+- 🛠️ Latest: **[GKod](https://github.com/shriyamgera/gkod)**, words to 3D-printable parts with my own fine-tuned model (LoRA, Apple MLX) · [live demo](https://shriyamgera.github.io/gkod/)
+
+- 🎮 **[Screw Rescue](https://shriyamgera.github.io/screw-rescue-play/)**, a Unity puzzle game you can play in the browser
+
+- 💬 Ask me about **React, React Native, TypeScript, Node, Playwright, fine-tuning small models**
 
 - 📫 How to reach me **shriyamgeraworks@gmail.com**
 
