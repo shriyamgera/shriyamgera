@@ -1,7 +1,7 @@
 <img src="./header.svg" alt="Shriyam Gera, software engineer: web, mobile and small fine-tuned models" width="100%">
 
 I build web and mobile apps, write the tests that keep them working, and train small AI models to do one job well.
-I'm a software engineer at Belzabar in Delhi, India. Before that I shipped React and React Native apps at three startups.
+Based in Delhi, India.
 
 **Open to** software engineering roles: full-stack, mobile, QA automation or applied AI. Remote, or on-site in Delhi NCR.
 
@@ -34,23 +34,6 @@ A 2D Unity puzzle game with 1,000 levels, each one proven winnable by a solver. 
 run on the web.
 
 [**Play it**](https://shriyamgera.github.io/screw-rescue-play/) · `Unity 6` `C#` `NUnit` `WebGL`
-
-## Work
-
-**Belzabar** · Software Engineer (Dev & QA) · Feb 2025 – now<br>
-Backend logic for a visual code-flow platform, UI and API test automation (Playwright, Postman, Mabl), and reusable
-Claude Code skills that take repetitive work off the team.
-
-**Escapekar** · React Developer · Dec 2024 – Mar 2025<br>
-Built an AI itinerary generator and the hotels and activities sections. Cut page load time by over 30%.
-
-**Mintworxs** · React Native Developer · Aug 2023 – Sep 2024<br>
-Built a point-of-sale app (transactions, inventory) in React Native, MobX and TypeScript.
-
-**ChatBucks** · React Native Developer · Apr 2023 – Aug 2023<br>
-UI screens, bug fixes and API integrations.
-
-B.Tech in Computer Science and Engineering (Data Science), Galgotias College, 2025.
 
 ## Tools
 
