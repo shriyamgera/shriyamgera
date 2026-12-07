@@ -1,32 +1,65 @@
-![Header](./github-header-image.png)
-<h1 align="center">Hi 👋, I'm Shriyam Gera</h1>
-<h3 align="center">A passionate developer from India</h3>
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
+<img src="./header.svg" alt="Shriyam Gera, software engineer: web, mobile and small fine-tuned models" width="100%">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=shriyamgera&label=Profile%20views&color=0e75b6&style=flat" alt="shriyamgera" /> </p>
+I build web and mobile apps, write the tests that keep them working, and train small AI models to do one job well.
+I'm a software engineer at Belzabar in Delhi, India. Before that I shipped React and React Native apps at three startups.
 
-- 🛠️ Latest: **[GKod](https://github.com/shriyamgera/gkod)**, words to 3D-printable parts with my own fine-tuned model (LoRA, Apple MLX) · [live demo](https://shriyamgera.github.io/gkod/)
+**Open to** software engineering roles: full-stack, mobile, QA automation or applied AI. Remote, or on-site in Delhi NCR.
 
-- 🎮 **[Screw Rescue](https://shriyamgera.github.io/screw-rescue-play/)**, a Unity puzzle game you can play in the browser
+[Portfolio](https://shriyamgera.vercel.app) · [LinkedIn](https://linkedin.com/in/shriyamgera) · [Email](mailto:shriyamgeraworks@gmail.com) · [LeetCode](https://leetcode.com/shriyamgera)
 
-- 💬 Ask me about **React, React Native, TypeScript, Node, Playwright, fine-tuning small models**
+## Projects
 
-- 📫 How to reach me **shriyamgeraworks@gmail.com**
+### [GKod](https://github.com/shriyamgera/gkod): words to 3D-printable parts
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/shriyamgera" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="shriyamgera" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/shriyamgera" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="shriyamgera" height="30" width="40" /></a>
-</p>
+Type "a phone stand, 80 mm wide", or upload a sketch or photo, and get a part you can print, as editable OpenSCAD code.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://github.com/puppeteer/puppeteer" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pptrdev/pptrdev-official.svg" alt="puppeteer" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+- Fine-tuned **Qwen2.5-Coder-1.5B** with LoRA on a 16 GB MacBook, using Apple MLX.
+- On a 400-prompt held-out set, exactly-right parts went from **10% to 24.5%** and printable parts from **40% to 82.5%**.
+- Trained only on examples made by a program and checked by a compiler. No AI-written training data.
+- The site compiles the code in the browser (WebAssembly), shows it in 3D, runs print checks and slices it for the printer.
+  Behind it: RAG on PostgreSQL/pgvector, an MCP server, Docker and GitHub Actions.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=shriyamgera&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="shriyamgera" /></p>
+[**Try it live**](https://shriyamgera.github.io/gkod/) · `Python` `MLX` `FastAPI` `PostgreSQL` `React` `TypeScript`
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=shriyamgera&show_icons=true&locale=en&theme=tokyonight" alt="shriyamgera" /></p>
+### [SpaceKeeper](https://github.com/shriyamgera/spacekeeper): a Mac clean-up app that stays offline
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=shriyamgera&&theme=tokyonight" alt="shriyamgera" /></p>
-<img src="https://d3frb2mbny706b.cloudfront.net/shriyamgera" width="600">
+Finds what is wasting space on a Mac and clears it safely. It cuts off its own internet access when it starts, and its
+AI runs on the Mac itself. Open source (MIT).
 
-[![An image of @shriyamgera's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/shriyamgera)](https://holopin.io/@shriyamgera)
+`Swift` `SwiftUI` `Apple Foundation Models`
+
+### [Screw Rescue](https://shriyamgera.github.io/screw-rescue-play/): a puzzle game you can play in the browser
+
+A 2D Unity puzzle game with 1,000 levels, each one proven winnable by a solver. Bombs, ice and ropes. The first 40 levels
+run on the web.
+
+[**Play it**](https://shriyamgera.github.io/screw-rescue-play/) · `Unity 6` `C#` `NUnit` `WebGL`
+
+## Work
+
+**Belzabar** · Software Engineer (Dev & QA) · Feb 2025 – now<br>
+Backend logic for a visual code-flow platform, UI and API test automation (Playwright, Postman, Mabl), and reusable
+Claude Code skills that take repetitive work off the team.
+
+**Escapekar** · React Developer · Dec 2024 – Mar 2025<br>
+Built an AI itinerary generator and the hotels and activities sections. Cut page load time by over 30%.
+
+**Mintworxs** · React Native Developer · Aug 2023 – Sep 2024<br>
+Built a point-of-sale app (transactions, inventory) in React Native, MobX and TypeScript.
+
+**ChatBucks** · React Native Developer · Apr 2023 – Aug 2023<br>
+UI screens, bug fixes and API integrations.
+
+B.Tech in Computer Science and Engineering (Data Science), Galgotias College, 2025.
+
+## Tools
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,nodejs,python,fastapi,postgres,docker,githubactions,tailwind,unity,cs&perline=12" alt="React, Next.js, TypeScript, Node.js, Python, FastAPI, PostgreSQL, Docker, GitHub Actions, Tailwind, Unity, C#">
+
+| Area | Tools |
+|---|---|
+| **Web and mobile** | React, Next.js, React Native, TypeScript, Node.js, Redux, MobX, Tailwind CSS |
+| **Testing** | Playwright, Postman, Mabl |
+| **AI** | LoRA fine-tuning, Apple MLX, RAG, pgvector, LLM evaluation, MCP |
+| **Backend and tools** | FastAPI, PostgreSQL, Docker, GitHub Actions, Git, Vercel |
+| **Games** | Unity, C# |
