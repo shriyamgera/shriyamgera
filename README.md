@@ -21,7 +21,7 @@ Type "a phone stand, 80 mm wide", or upload a sketch or photo, and get a part yo
 
 [**Try it live**](https://shriyamgera.github.io/gkod/) · `Python` `MLX` `FastAPI` `PostgreSQL` `React` `TypeScript`
 
-### [SpaceKeeper](https://github.com/shriyamgera/spacekeeper): a Mac clean-up app that stays offline
+### [SpaceSmith](https://github.com/shriyamgera/spacesmith): a Mac clean-up app that stays offline
 
 Finds what is wasting space on a Mac and clears it safely. It cuts off its own internet access when it starts, and its
 AI runs on the Mac itself. Open source (MIT).
